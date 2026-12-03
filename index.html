@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Campus Portal - student dashboard">
+  <title>Smart Campus Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Smart Campus Portal home">
+      <span class="brand-mark">SC</span>
+      <span>Smart Campus <small>STUDENT PORTAL</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#announcements">Announcements</a>
+      <a href="#timetable">Timetable</a>
+      <a href="#events">Events</a>
+    </nav>
+    <div class="top-actions">
+      <span class="avatar" title="Student profile">MK</span>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </header>
+
+  <main class="container" id="dashboard">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">MONDAY, 3 DECEMBER 2026</p>
+        <h1>Good morning, Student <span>✦</span></h1>
+        <p class="muted">Here's what's happening on your campus today.</p>
+      </div>
+      <div class="welcome-tag">🎓 &nbsp; Academic Year 2026–27</div>
+    </section>
+
+    <section class="stats" aria-label="Student overview">
+      <article class="stat-card">
+        <div class="stat-icon purple">▦</div>
+        <p>Attendance</p>
+        <h2>92.5%</h2>
+        <span class="positive">↑ 2.5% this month</span>
+      </article>
+      <article class="stat-card">
+        <div class="stat-icon blue">◷</div>
+        <p>Classes today</p>
+        <h2>04</h2>
+        <span class="muted">Next: 10:30 AM</span>
+      </article>
+      <article class="stat-card">
+        <div class="stat-icon orange">▤</div>
+        <p>Assignments</p>
+        <h2>03</h2>
+        <span class="warning">2 due this week</span>
+      </article>
+      <article class="stat-card">
+        <div class="stat-icon green">✧</div>
+        <p>Upcoming events</p>
+        <h2>02</h2>
+        <span class="muted">Next event: Friday</span>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel" id="announcements">
+        <div class="panel-heading">
+          <div><p class="eyebrow">STAY UPDATED</p><h2>Latest announcements</h2></div>
+          <a href="#announcements">View all</a>
+        </div>
+        <div class="announcement">
+          <span class="announcement-icon purple">📢</span>
+          <div><h3>Internal Assessment Schedule</h3><p>The upcoming internal assessment timetable has been published.</p><small>Academic Office · 2 hours ago</small></div>
+          <span class="tag new">New</span>
+        </div>
+        <div class="announcement">
+          <span class="announcement-icon blue">📚</span>
+          <div><h3>Library Hours Extended</h3><p>The central library will remain open until 8:00 PM this week.</p><small>Library · Yesterday</small></div>
+        </div>
+        <div class="announcement">
+          <span class="announcement-icon orange">🏅</span>
+          <div><h3>Annual Sports Registration</h3><p>Register for your favourite events before Friday.</p><small>Sports Committee · 2 days ago</small></div>
+        </div>
+      </article>
+
+      <article class="panel" id="timetable">
+        <div class="panel-heading">
+          <div><p class="eyebrow">YOUR SCHEDULE</p><h2>Today's timetable</h2></div>
+          <span class="tag">Monday</span>
+        </div>
+        <div class="class-row current">
+          <span class="time">09:00<br><small>10:00</small></span>
+          <span class="class-dot purple-dot"></span>
+          <div class="class-info"><h3>Data Structures</h3><p>Room 204 · CS Block</p></div>
+          <span class="tag live">Now</span>
+        </div>
+        <div class="class-row">
+          <span class="time">10:30<br><small>11:30</small></span>
+          <span class="class-dot blue-dot"></span>
+          <div class="class-info"><h3>Database Management</h3><p>Lab 02 · CS Block</p></div>
+        </div>
+        <div class="class-row">
+          <span class="time">11:30<br><small>12:30</small></span>
+          <span class="class-dot orange-dot"></span>
+          <div class="class-info"><h3>Computer Networks</h3><p>Room 108 · Main Block</p></div>
+        </div>
+        <div class="class-row">
+          <span class="time">01:30<br><small>02:30</small></span>
+          <span class="class-dot green-dot"></span>
+          <div class="class-info"><h3>Software Engineering</h3><p>Room 204 · CS Block</p></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel events-panel" id="events">
+      <div class="panel-heading">
+        <div><p class="eyebrow">CAMPUS LIFE</p><h2>Upcoming events</h2></div>
+        <a href="#events">Explore events</a>
+      </div>
+      <div class="event-list">
+        <div class="event-card"><div class="date-box"><b>06</b><span>DEC</span></div><div><h3>TechFest 2026</h3><p>Friday · 10:00 AM · Auditorium</p></div><span class="tag">Technical</span></div>
+        <div class="event-card"><div class="date-box"><b>12</b><span>DEC</span></div><div><h3>Campus Cultural Day</h3><p>Thursday · 09:30 AM · Open Ground</p></div><span class="tag">Cultural</span></div>
+      </div>
+    </section>
+
+    <footer>© 2026 Smart Campus Portal <span>Designed for a smarter campus experience.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
